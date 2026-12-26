@@ -6,7 +6,7 @@ I'm Jessie Parker, a cybersecurity practitioner working across offensive securit
 
 I run a home lab focused on Active Directory attack chains and the detection engineering needed to catch them, working hands-on with tools like BloodHound, Impacket, NetExec, Rubeus, and Certipy on the offensive side, and Sysmon/Wazuh on the defensive side. This repo collects write-ups from that lab work — case studies that walk through what I did, why it worked, and what a defender would need in place to catch it.
 
-I'm currently pursuing offensive security and detection engineering roles. You can find my other projects on [GitHub](https://github.com/jp101216), connect with me on [LinkedIn](https://linkedin.com/in/jessie-parker-17a495421), or check out my [PowerShell IR/ops toolkit](https://github.com/jp101216/PowerShell-Ops-IR-Toolkit).
+I'm currently pursuing offensive security and detection engineering roles. You can find my other projects on [GitHub](https://github.com/jp101216), connect with me on [LinkedIn](https://linkedin.com/in/jp101216), or check out my [PowerShell IR/ops toolkit](https://github.com/jp101216/PowerShell-Ops-IR-Toolkit).
 
 ---
 
