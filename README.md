@@ -25,3 +25,7 @@ I'm currently pursuing offensive security and detection engineering roles. You c
 ## License
 
 MIT — see [`LICENSE`](./LICENSE).
+
+---
+
+Part of [Sector 0 Cyber](https://sector0cyber.com)
