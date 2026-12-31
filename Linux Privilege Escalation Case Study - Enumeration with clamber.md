@@ -4,7 +4,7 @@
 |---|---|
 | **Date** | 2026-12-30 |
 | **Author** | Jessie Parker, Sector 0 Cyber |
-| **Tool** | clamber v0.1.1 (Rust) |
+| **Tool** | [clamber](https://github.com/jp101216/clamber) v0.1.1 (Rust) |
 | **Target** | Disposable Ubuntu 24.04 cloud VM, misconfigured on purpose |
 | **Starting access** | Local shell as an unprivileged user (`lowpriv`) |
 | **ATT&CK** | v20, mainly TA0004 (Privilege Escalation) |
@@ -73,7 +73,7 @@ The scan returned 1 critical, 12 high, 3 medium and 3 informational findings. So
 | 50.0 | Medium | Confirmed | World-writable directory | T1574 |
 | 46.0 | Medium | High | World-writable files (2) | T1543.002 (unit file only) |
 
-The world-writable mappings here differ from the tool's output. clamber v0.1.1 tags those findings T1222.002, but that technique covers an attacker *changing* permissions, not finding them already weak.
+The world-writable mappings here differ from the tool's output. clamber v0.1.1 tags those findings T1222.002, but that technique covers an attacker *changing* permissions, not finding them already weak. v0.1.2 changes the tag to T1574.
 
 ### What was checked by hand
 
@@ -120,7 +120,7 @@ v0.1.1 asks the kernel with `faccessat(2)`, accepts only regular files and visit
 
 - One VM and one distribution. The false-positive result may not hold on other hosts.
 - The GTFOBins list in clamber is hand-curated and incomplete.
-- clamber's Windows and macOS checks are not implemented yet.
+- clamber runs on Linux only. Windows and macOS support is planned.
 - clamber was not compared against other enumeration tools.
 
 ## Appendix: reproduce the lab
